@@ -1,10 +1,10 @@
 """
-hello.py
+hw13.py
 ====================================
-This is an example file with correct docstring examples
+This is an example file with regex and pandas.
 
-| Author: Seth McNeill
-| Date: 2025 September 07
+| Author: Kyriacos Savva
+| Date: 2026 April 27
 """
 import requests
 import re
