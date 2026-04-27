@@ -6,8 +6,7 @@
 regex & pandas ks documentation
 ===============================
 
-CHANGE THE NAME OF THE MODULE hello BELOW AFTER YOU CHANGE THE NAME OF hello.py TO MATCH YOUR PROJECT!
-Then you can change these documentation lines
+regex & pandas demonstration 
 
 .. automodule:: hw13
    :members:
